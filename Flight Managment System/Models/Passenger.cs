@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Flight_Managment_System.Models
+{
+    public class Passenger
+    {
+        public int PassengerId { get; set; }// system generated
+        public string PassengerName { get; set; }// user input
+        public string passengerEmail { get; set; }// user input
+        public string passengerPhone { get; set; }// user input
+        public string passportNumber { get; set; }// user input
+        public string nationality { get; set; }// user input
+            }
+}
